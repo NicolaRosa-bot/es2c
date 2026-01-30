@@ -1,0 +1,14 @@
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\bin\Debug\net10.0\es2selezione.exe
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\bin\Debug\net10.0\es2selezione.deps.json
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\bin\Debug\net10.0\es2selezione.runtimeconfig.json
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\bin\Debug\net10.0\es2selezione.dll
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\bin\Debug\net10.0\es2selezione.pdb
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.AssemblyInfoInputs.cache
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.AssemblyInfo.cs
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.csproj.CoreCompileInputs.cache
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.dll
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\refint\es2selezione.dll
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.pdb
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\es2selezione.genruntimeconfig.cache
+C:\Users\Nicola\source\repos\es2selezione\es2selezione\obj\Debug\net10.0\ref\es2selezione.dll
